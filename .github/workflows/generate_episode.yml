@@ -1,0 +1,33 @@
+name: Leo Kids - Generate Episode
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # 01.00 WIB setiap hari
+  workflow_dispatch:
+    inputs:
+      format:
+        description: "Format episode (long atau short)"
+        default: "long"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Riset tren & tulis episode Leo
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VIDEO_FORMAT: ${{ github.event.inputs.format || 'long' }}
+        run: python scripts/generate_episode.py
+      - name: Simpan hasil episode ke repo
+        run: |
+          git config user.name "leo-kids-bot"
+          git config user.email "bot@leokids.local"
+          git add data/
+          git diff --cached --quiet || (git commit -m "Auto episode $(date -u +%Y-%m-%d)" && git push)
