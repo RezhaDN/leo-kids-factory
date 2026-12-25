@@ -1,0 +1,69 @@
+name: Leo Kids - Render Video
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # 08.00 WIB setiap hari
+  workflow_dispatch:
+    inputs:
+      voice:
+        description: "Suara TTS (id-ID-ArdiNeural atau id-ID-GadisNeural)"
+        default: "id-ID-ArdiNeural"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg, font & library gratis
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core fontconfig
+          pip install --no-cache-dir edge-tts pillow
+
+      - name: Render video, audio, subtitle & thumbnail (maks 3x percobaan)
+        env:
+          TTS_VOICE: ${{ github.event.inputs.voice || 'id-ID-ArdiNeural' }}
+          TTS_PITCH: "+18Hz"
+          TTS_RATE: "+4%"
+        run: |
+          for attempt in 1 2 3; do
+            echo "=== Percobaan render $attempt/3 ==="
+            rm -rf output/tmp output/leo_episode.mp4 output/thumbnail.jpg output/subtitles.srt output/qc_report.json
+            if python scripts/render_video.py; then
+              echo "Render berhasil pada percobaan $attempt"
+              exit 0
+            fi
+            echo "Gagal pada percobaan $attempt, tunggu 10 detik..."
+            sleep 10
+          done
+          echo "ERROR: Render gagal setelah 3 percobaan."
+          exit 1
+
+      - name: Tampilkan laporan QC di ringkasan
+        if: always()
+        run: |
+          if [ -f output/qc_report.json ]; then
+            echo "### Laporan QC Leo Kids" >> "$GITHUB_STEP_SUMMARY"
+            echo "<pre>" >> "$GITHUB_STEP_SUMMARY"
+            cat output/qc_report.json >> "$GITHUB_STEP_SUMMARY"
+            echo "</pre>" >> "$GITHUB_STEP_SUMMARY"
+            cat output/qc_report.json
+          fi
+
+      - name: Upload hasil video & thumbnail (Artifact)
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: leo-kids-video-${{ github.run_number }}
+          path: |
+            output/leo_episode.mp4
+            output/thumbnail.jpg
+            output/subtitles.srt
+            output/qc_report.json
+          retention-days: 14
