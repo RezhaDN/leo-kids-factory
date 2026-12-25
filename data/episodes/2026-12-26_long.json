@@ -1,0 +1,280 @@
+{
+  "episode_id": "LEO-2026-12-26-LONG",
+  "date_wib": "2026-12-26",
+  "format": "long",
+  "aspect_ratio": "16:9",
+  "trend_source": "https://trends.google.com/trending/rss?geo=ID",
+  "trend_basis": "cuaca hari ini (mengenal pentingnya merawat tanaman di hari yang cerah)",
+  "title": "Petualangan Leo dan Cuaca Cerah di Taman",
+  "theme": "Mengenal Cuaca & Merawat Lingkungan",
+  "hook_3s": "Halo teman-teman! Lihat langit cerah pagi ini, indah sekali ya!",
+  "problem": "Bunga-bunga di taman terlihat layu karena belum disiram pada cuaca yang cerah.",
+  "education_value": "Mengajarkan anak peduli lingkungan, mengenal cuaca cerah, dan belajar berhitung secara interaktif.",
+  "description": "Leo si anak singa ceria bersama burung kecil Pipit memanfaatkan cuaca cerah untuk menyiram tanaman yang layu. Ayo bantu Leo berhitung pot bunga!",
+  "hashtags": [
+    "#LeoKids",
+    "#AnimasiAnak",
+    "#CeritaAnak",
+    "#PetualanganLeo"
+  ],
+  "tags": [
+    "cuaca cerah",
+    "animasi anak indonesia",
+    "belajar berhitung",
+    "edukasi anak"
+  ],
+  "supporting_cast": [
+    {
+      "role": "teman_1",
+      "name": "Pipit",
+      "species": "Burung Kecil Biru",
+      "personality": "Ceria, lincah, dan suka bernyanyi"
+    }
+  ],
+  "thumbnail_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. 3D animated style, cute young anthropomorphic lion Leo waving happily near colorful flower garden under bright sunny blue sky. Aspect ratio 16:9, vibrant thumbnail.",
+  "shots": [
+    {
+      "shot_no": 1,
+      "camera": "zoom_in",
+      "bg_mood": "pagi_cerah",
+      "sfx": "chirp",
+      "emotion": "ceria",
+      "visual": "Leo melambaikan tangan di taman rumput hijau segar pagi hari.",
+      "leo_action": "Melompat kecil dan melambaikan tangan gembira ke arah kamera.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Halo teman-teman! Selamat pagi! Lihat, cuaca hari ini cerah sekali ya!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Ciap ciap! Matahari bersinar terang, udara segar sekali pagi ini!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Wah, Leo dan Pipit siap memulai petualangan seru hari ini!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Cute lion kid waving happily in bright sunny park, tiny blue bird flying nearby, wide shot, vibrant atmosphere. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 2,
+      "camera": "pan_right",
+      "bg_mood": "taman_siang",
+      "sfx": "whoosh",
+      "emotion": "penasaran",
+      "visual": "Leo melihat taman bunga merah dan kuning yang agak layu.",
+      "leo_action": "Berjalan mendekati pot bunga sambil memiringkan kepala bingung.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Eh, coba lihat bunga-bunga ini! Kenapa daunnya menunduk dan sedikit layu?"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Cuaca hari ini cukup panas, Leo! Bunga-bunga ini pasti sangat haus!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Kasihan sekali bunga-bunga itu. Apa yang harus Leo lakukan ya?"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Little lion bending down looking at drooping colorful flowers in sunny park, curious face, medium shot. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 3,
+      "camera": "close_up",
+      "bg_mood": "lucu_ceria",
+      "sfx": "sparkle",
+      "emotion": "antusias",
+      "visual": "Wajah Leo tersenyum lebar mendapat ide cemerlang menyiram bunga.",
+      "leo_action": "Menepuk kedua tangan gembira dengan mata berbinar-binar cerah.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Aha! Aku punya ide bagus! Kita bisa menyiramnya dengan air segar!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Setuju! Aku akan bantu mencari alat penyiram air merah di sana!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Wah, ide yang sangat cerdas! Leo anak yang baik hati sekali."
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Close-up of cheerful lion kid getting a bright idea, clapping hands happily, bright sunny park background. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 4,
+      "camera": "pan_left",
+      "bg_mood": "hutan_segar",
+      "sfx": "boing",
+      "emotion": "semangat",
+      "visual": "Leo membawa ember siram merah menuju kolam air bersih.",
+      "leo_action": "Berlari kecil sambil membawa ember penyiram air plastik merah.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Yuk kita ambil air jernih di dekat kolam taman ini!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Ayo berlari cepat! Jangan sampai embernya terjatuh atau tumpah ya!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Semangat Leo dan Pipit luar biasa demi menolong bunga yang haus."
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Cute lion kid happily carrying red watering can towards clear park pond, side view, bright action shot. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 5,
+      "camera": "shake_laugh",
+      "bg_mood": "lucu_ceria",
+      "sfx": "splash",
+      "emotion": "kaget_lucu",
+      "visual": "Cipratan air mengenai hidung Leo membuat Leo tertawa terbahak.",
+      "leo_action": "Terkejut kena cipratan air lalu tertawa sambil mengusap hidung.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Byur! Aduh, airnya dingin dan segar sekali mengenai hidungku! Lucu!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Haha! Hati-hati Leo, kamu jadi basah terkena cipratan air kolam!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Momen menyegarkan di hari cerah ini membuat suasana makin ceria!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Cute lion kid surprised with water splash on nose, laughing playfully near pond, dynamic funny shot. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 6,
+      "camera": "zoom_out",
+      "bg_mood": "taman_siang",
+      "sfx": "chime",
+      "emotion": "interaktif",
+      "visual": "Leo berdiri di depan tiga pot bunga yang akan disiram.",
+      "leo_action": "Menunjuk ke arah pot bunga sambil menatap kamera interaktif.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Teman-teman di rumah, ayo bantu aku menghitung pot bunga ini!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Satu... dua... tiga pot bunga warna-warni yang sangat cantik!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Hebat! Ada tiga pot bunga yang butuh kesegaran air hari ini."
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Cute lion kid pointing at three colorful flower pots in bright park, interactive camera angle, wide view. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 7,
+      "camera": "zoom_in",
+      "bg_mood": "ajaib_emas",
+      "sfx": "pop",
+      "emotion": "gembira",
+      "visual": "Bunga-bunga mendadak mekar kembali setelah disiram air segar.",
+      "leo_action": "Menyiram air perlahan dari ember merah ke kelopak bunga.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Siram... siram... Nah, minum air yang banyak ya bunga manis!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Lihat! Daunnya mulai tegak dan bunganya mekar makin indah sekali!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Keajaiban air di cuaca cerah membuat taman kembali indah menawan."
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Cute lion kid watering blooming glowing flowers with red watering can, magical sparkles effect, medium shot. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 8,
+      "camera": "pan_right",
+      "bg_mood": "hutan_segar",
+      "sfx": "sparkle",
+      "emotion": "kagum",
+      "visual": "Kupu-kupu berwarna-warni datang hinggap di atas bunga segar.",
+      "leo_action": "Tersenyum gembira sambil memperhatikan kupu-kupu menari indah.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Wah! Kupu-kupu menari gembira karena bunganya sudah segar kembali!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Taman kita jadi makin cantik dan penuh warna warni ceria!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Kebaikan kecil Leo membawa kebahagiaan untuk semua makhluk di taman."
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Cute lion kid watching colorful butterflies flying around fresh flowers, sunny green park background. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 9,
+      "camera": "close_up",
+      "bg_mood": "sore_hangat",
+      "sfx": "laugh",
+      "emotion": "hangat",
+      "visual": "Matahari sore keemasan menyinari Leo dan Pipit berpelukan gembira.",
+      "leo_action": "Merapikan rambut surainya sambil tersenyum hangat ke kamera.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Menjaga tanaman di hari cerah itu sangat mudah dan menyenangkan!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Benar! Jangan lupa selalu menyiram tanaman di rumah kalian ya!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Anak pintar selalu sayang pada tumbuhan dan lingkungan sekitar kita."
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Warm close-up of cute lion kid smiling happily under warm golden sunset light, peaceful park background. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 10,
+      "camera": "zoom_out",
+      "bg_mood": "sore_hangat",
+      "sfx": "chime",
+      "emotion": "ceria",
+      "visual": "Leo dan Pipit melambaikan tangan bersama di bawah langit sore.",
+      "leo_action": "Melambaikan tangan ceria ke arah layar menutup episode.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Sampai jumpa di petualangan Leo berikutnya! Dah teman-teman semua!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Ciap ciap! Sampai jumpa lagi, tetap semangat dan ceria selalu!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Sampai jumpa! Mari terus belajar dan berbuat baik setiap hari!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Cute lion kid and tiny blue bird waving goodbye under golden sunset sky, full body, cinematic ending shot. Aspect ratio 16:9, no text, no watermark."
+    }
+  ],
+  "model_used": "gemini-3.6-flash",
+  "generated_at_wib": "2026-12-26T05:35:31.421509+07:00",
+  "cost_rp": 0
+}
