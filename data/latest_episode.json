@@ -1,0 +1,88 @@
+{
+  "episode_id": "LEO-2026-12-25-LONG",
+  "date_wib": "2026-12-25",
+  "format": "long",
+  "aspect_ratio": "16:9",
+  "trend_source": "https://trends.google.com/trending/rss?geo=ID",
+  "trend_basis": "Mengadaptasi ide dasar dari tren 'khutbah jumat renungan akhir tahun' menjadi topik renungan kebaikan dan pentingnya saling berbagi di akhir tahun, dikemas dalam kegiatan menanam bunga ajaib di taman kota yang ramah anak.",
+  "title": "Leo dan Biji Bunga Kebaikan",
+  "theme": "Merawat Tanaman, Kesabaran, dan Refleksi Berbagi di Akhir Tahun",
+  "hook_3s": "Lihat! Ada biji emas berkilau di tanah! Bisakah biji ini mekar sebelum hari berganti?",
+  "problem": "Leo menemukan biji ajaib yang butuh perhatian khusus agar bisa mekar, tetapi Leo belum tahu cara merawat tanaman dengan benar dan hampir menyiramnya terlalu banyak.",
+  "education_value": "Mengajarkan anak-anak tentang proses tumbuh tanaman (membutuhkan tanah, air secukupnya, dan sinar matahari), pentingnya rasa sabar, serta indahnya berbagi kebahagiaan di akhir tahun.",
+  "description": "Menjelang akhir tahun, Leo si anak singa menemukan biji emas berkilau di taman kota. Bersama teman-teman kecilnya, Leo belajar cara menanam, menyiram dengan pas, dan menunggu dengan sabar hingga bunga kebaikan mekar dan membawa keceriaan bagi semua orang!",
+  "hashtags": [
+    "#LeoKids",
+    "#AnimasiAnak",
+    "#CeritaAnak",
+    "#PetualanganLeo",
+    "#KartunAnak"
+  ],
+  "tags": [
+    "animasi anak indonesia",
+    "kartun leo 3d",
+    "edukasi menanam anak",
+    "cerita edukasi 3-7 tahun",
+    "renungan akhir tahun anak"
+  ],
+  "thumbnail_prompt": "A high-quality 3D cartoon shot of Leo, a cute 5-year-old anthropomorphic lion with golden fur, big friendly brown eyes, and a short soft golden-brown mane, wearing a light blue t-shirt with a yellow star emblem, red shorts, and white sneakers. He is kneeling happily in a lush green city park, pointing excitedly at a small sparkling golden sprout in a red flowerpot. Sunlight streaming through tree leaves, vibrant colors, cinematic lighting, 16:9 aspect ratio, no text, no watermark.",
+  "scenes": [
+    {
+      "scene_no": 1,
+      "duration_sec": 30,
+      "visual": "Kamera mendekat cepat ke arah Leo yang sedang berjalan santai di taman kota yang asri. Tiba-tiba di antara rumput hijau, tampak kilauan cahaya emas kecil.",
+      "leo_action": "Leo membungkuk, membelalakkan matanya yang besar dan cokelat dengan penuh rasa penasaran, lalu memegang biji emas kecil berkilau itu.",
+      "emotion": "Penasaran dan gembira",
+      "narration": "Halo Teman Leo! Wah, lihat ini! Ada biji emas yang berkilau di tanah. Biji apa ya ini? Ayo kita cari tahu bersama!",
+      "image_prompt": "3D cartoon scene, 16:9 aspect ratio. Leo, a cute 5-year-old anthropomorphic lion with golden fur, round friendly face, big brown eyes, short golden-brown mane, wearing a light blue t-shirt with a yellow star emblem, red shorts, and white sneakers, is bending down in a bright sunny city park. He is holding a tiny glowing golden seed in his paws with a curious smile. Lush green grass and colorful park background, clear blue sky, kid-friendly, highly detailed, vibrant colors, no text, no watermark."
+    },
+    {
+      "scene_no": 2,
+      "duration_sec": 35,
+      "visual": "Leo menaruh biji itu di pot tanah kecil. Ia membawa ceret penyiram air yang ukurannya agak terlalu besar untuknya.",
+      "leo_action": "Leo mencoba menyiram biji tersebut, namun air keluar terlalu kencang hingga membuat genangan air kecil di sekitar pot.",
+      "emotion": "Terkejut dan sedikit bingung",
+      "narration": "Ups! Airnya kebanyakan! Waduh, ternyata tanaman tidak boleh disiram terlalu banyak air, ya. Biji ajaib ini butuh air yang cukup dan sinar matahari!",
+      "image_prompt": "3D cartoon scene, 16:9 aspect ratio. Leo, a cute 5-year-old anthropomorphic lion with golden fur, round friendly face, big brown eyes, short golden-brown mane, wearing a light blue t-shirt with a yellow star emblem, red shorts, and white sneakers, looking surprised near a small flowerpot overflowing with water. He holds a cute blue watering can. Sunny park environment, bright vibrant aesthetic, cinematic background, no text, no watermark."
+    },
+    {
+      "scene_no": 3,
+      "duration_sec": 40,
+      "visual": "Leo memindahkan pot ke tempat yang terpapar sinar matahari hangat. seekor kupu-kupu kuning hinggap di atas bahu Leo.",
+      "leo_action": "Leo menyiram tanahnya perlahan-lahan menggunakan tetesan halus, lalu mengusap keringat di dahinya sambil tersenyum bangga.",
+      "emotion": "Fokus dan bersemangat",
+      "narration": "Nah, sekarang jumlah airnya sudah pas! Lalu kita taruh pot ini di tempat yang hangat. Tanaman butuh sinar matahari untuk tumbuh kuat!",
+      "image_prompt": "3D cartoon scene, 16:9 aspect ratio. Leo, a cute 5-year-old anthropomorphic lion with golden fur, round friendly face, big brown eyes, short golden-brown mane, wearing a light blue t-shirt with a yellow star emblem, red shorts, and white sneakers, carefully sprinkling small water droplets into a flowerpot under bright golden sunlight. A cute yellow butterfly is resting on his shoulder. Charming park setting, colorful, kid-friendly 3D animation, no text, no watermark."
+    },
+    {
+      "scene_no": 4,
+      "duration_sec": 35,
+      "visual": "Leo duduk di bangku taman sambil memperhatikan pot secara terus-menerus. Ia menatap jam tangannya yang mainan.",
+      "leo_action": "Leo memiringkan kepala, bersin kecil karena kena sedikit tanah di hidungnya, lalu tertawa gemas sendiri.",
+      "emotion": "Lucu dan sabar",
+      "narration": "Achoo! Haha, ada tanah di hidung Leo! Menunggu tanaman tumbuh memang butuh kesabaran, Teman-teman. Sama seperti kita belajar hal-hal baru!",
+      "image_prompt": "3D cartoon scene, 16:9 aspect ratio. Close-up of Leo, a cute 5-year-old anthropomorphic lion with golden fur, round friendly face, big brown eyes, short golden-brown mane, wearing a light blue t-shirt with a yellow star emblem, red shorts, and white sneakers. He has a funny little smudge of brown soil on his dark brown nose, laughing cheerfully while sitting on a wooden park bench next to a potted plant. Whimsical atmosphere, high detail, no text, no watermark."
+    },
+    {
+      "scene_no": 5,
+      "duration_sec": 40,
+      "visual": "Tiba-tiba kelopak bunga emas raksasa mekar dari pot dengan efek kilau cahaya ajaib. Kelopak bunganya memancarkan aroma dan keceriaan yang hangat.",
+      "leo_action": "Leo melompat gembira dengan kedua tangan terangkat ke atas, matanya berbinar-binar melihat bunga kebaikan mekar sempurna.",
+      "emotion": "Kagum dan sangat bahagia",
+      "narration": "Wahhh! Lihat, Teman-teman! Bunganya mekar indah sekali! Kerja keras dan kesabaran kita berbuah manis!",
+      "image_prompt": "3D cartoon scene, 16:9 aspect ratio. Leo, a cute 5-year-old anthropomorphic lion with golden fur, round friendly face, big brown eyes, short golden-brown mane, wearing a light blue t-shirt with a yellow star emblem, red shorts, and white sneakers, jumping joyfully with arms wide open. In front of him, a magical golden sunflower with sparkling light effects has fully bloomed in the pot. Warm sunset glow in a beautiful park, magical 3D cartoon style, no text, no watermark."
+    },
+    {
+      "scene_no": 6,
+      "duration_sec": 30,
+      "visual": "Leo memetik kelopak kebaikan berkilau dan membagikannya ke beberapa ekor burung dan kupu-kupu di taman. Lanskap taman terlihat hangat berkat efek refleksi akhir tahun.",
+      "leo_action": "Leo melambaikan tangan ke arah kamera dengan senyum paling ramah.",
+      "emotion": "Hangat dan penuh kasih",
+      "narration": "Di akhir tahun ini, yuk kita bagikan kebaikan dan rasa kasih sayang kepada sesama. Sampai jumpa di petualangan Leo berikutnya! Dadah!",
+      "image_prompt": "3D cartoon scene, 16:9 aspect ratio. Leo, a cute 5-year-old anthropomorphic lion with golden fur, round friendly face, big brown eyes, short golden-brown mane, wearing a light blue t-shirt with a yellow star emblem, red shorts, and white sneakers, standing center stage in the park, waving warmly at the camera with a bright happy smile. Small cute birds and butterflies around him, cozy end-of-year golden hour lighting, peaceful cinematic 3D style, no text, no watermark."
+    }
+  ],
+  "model_used": "gemini-3.6-flash",
+  "generated_at_wib": "2026-12-25T14:50:50.700057+07:00",
+  "cost_rp": 0
+}
