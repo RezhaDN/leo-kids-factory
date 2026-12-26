@@ -1,0 +1,248 @@
+{
+  "episode_id": "LEO-2026-12-27-LONG",
+  "date_wib": "2026-12-27",
+  "format": "long",
+  "aspect_ratio": "16:9",
+  "trend_source": "https://trends.google.com/trending/rss?geo=ID",
+  "trend_basis": "Tren Google ID 'subuh hari ini' diadaptasi menjadi tema keindahan subuh dan mengumpulkan embun pagi ajaib.",
+  "title": "Petualangan Embun Subuh Ajaib",
+  "theme": "Menyambut Pagi & Berhitung Bersama",
+  "hook_3s": "Keajaiban embun subuh berkilau di taman bunga!",
+  "problem": "Bunga Mekar Ajaib butuh tiga embun berkilau agar bisa mekar sempurna.",
+  "education_value": "Belajar berhitung 1 sampai 3, menghargai keindahan alam subuh, dan bekerja sama.",
+  "description": "Leo, Pipit, dan Ciki bangun subuh untuk mengumpulkan tiga embun ajaib. Ayo bantu Leo berhitung dan menyegarkan bunga taman!",
+  "hashtags": [
+    "#LeoKids",
+    "#AnimasiAnak",
+    "#CeritaAnak",
+    "#PetualanganLeo",
+    "#SubuhCeria"
+  ],
+  "tags": [
+    "animasi anak",
+    "leo si singa",
+    "belajar berhitung",
+    "cerita subuh",
+    "pagi cerah"
+  ],
+  "supporting_cast": [
+    {
+      "role": "teman_1",
+      "name": "Pipit",
+      "species": "Burung Kecil Biru",
+      "personality": "Lincah, ceria, dan suka bernyanyi"
+    },
+    {
+      "role": "teman_2",
+      "name": "Ciki",
+      "species": "Tupai Cokelat",
+      "personality": "Pemberani, suka melompat, dan jahil"
+    }
+  ],
+  "thumbnail_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Wide shot, cute lion cub pointing at a glowing morning dew drop on a pink flower petal, sunrise light background, 3d style. Aspect ratio 16:9, vibrant thumbnail.",
+  "shots": [
+    {
+      "shot_no": 1,
+      "camera": "zoom_in",
+      "bg_mood": "pagi_cerah",
+      "sfx": "chirp",
+      "emotion": "ceria",
+      "visual": "Leo melompat gembira menyambut matahari terbit di taman yang cerah.",
+      "leo_action": "Membuka tangan lebar-lebar dan tersenyum gembira menghadap kamera.",
+      "dialogues": [
+        {
+          "speaker": "narator",
+          "text": "Halo teman-teman! Lihat, matahari subuh sudah terbit dengan sangat indah dan hangat pagi ini!"
+        },
+        {
+          "speaker": "leo",
+          "text": "Selamat pagi dunia! Wah, udara subuh ini segar sekali! Ayo kita mulai petualangan seru kita hari ini!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Medium shot, cute lion cub standing on grass with arms open wide, warm sunrise background, soft morning light, 3d style. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 2,
+      "camera": "pan_right",
+      "bg_mood": "ajaib_emas",
+      "sfx": "sparkle",
+      "emotion": "penasaran",
+      "visual": "Pipit terbang mendekati Leo di dekat bunga kuncup raksasa.",
+      "leo_action": "Menunjuk bunga kuncup berwarna ungu yang belum mekar.",
+      "dialogues": [
+        {
+          "speaker": "teman_1",
+          "text": "Leo, lihat! Bunga Subuh Ajaib ini belum mekar karena haus! Kita harus menolongnya sekarang juga!"
+        },
+        {
+          "speaker": "leo",
+          "text": "Kasihan sekali bunga ini. Jangan khawatir Pipit, kita pasti bisa membantunya mekar dengan indah pagi ini!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Medium side view shot, cute lion cub pointing at a large closed purple flower bud, blue bird flying nearby, golden sunrise. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 3,
+      "camera": "close_up",
+      "bg_mood": "hutan_segar",
+      "sfx": "pop",
+      "emotion": "semangat",
+      "visual": "Ciki muncul dari balik semak membawa petunjuk daun hijau.",
+      "leo_action": "Mendekatkan telinga dan mengangguk-angguk mendengarkan penjelasan Ciki.",
+      "dialogues": [
+        {
+          "speaker": "teman_2",
+          "text": "Aku tahu rahasianya! Bunga ini butuh tiga tetes embun subuh yang berkilau emas agar bisa mekar!"
+        },
+        {
+          "speaker": "leo",
+          "text": "Tiga tetes embun subuh ajaib? Wah, menarik sekali! Ayo teman-teman di rumah, bantu kami mencarinya bersama!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Close up shot, cute brown squirrel holding a green leaf, lion cub listening attentively, lush morning forest background, 3d style. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 4,
+      "camera": "pan_left",
+      "bg_mood": "ajaib_emas",
+      "sfx": "sparkle",
+      "emotion": "takjub",
+      "visual": "Leo melihat tetesan embun pertama berkilau di atas daun hijau.",
+      "leo_action": "Berjinjit perlahan mendekati tetesan embun berkilau dengan mata berbinar.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Hore! Aku menemukan tetesan embun yang pertama! Lihat betapa berkilaunya embun subuh ini, sangat cantik kan?"
+        },
+        {
+          "speaker": "narator",
+          "text": "Wah hebat sekali Leo! Mari kita hitung bersama-sama ya teman-teman. Ini tetesan embun nomor satu!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Medium shot, cute lion cub tiptoeing towards a single glowing dewdrop on a big leaf, sparkling atmosphere, 3d style. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 5,
+      "camera": "zoom_in",
+      "bg_mood": "lucu_ceria",
+      "sfx": "boing",
+      "emotion": "gembira",
+      "visual": "Ciki melompat tinggi dan menemukan embun kedua di dahan.",
+      "leo_action": "Menadah tangan di bawah dahan sambil tertawa riang.",
+      "dialogues": [
+        {
+          "speaker": "teman_2",
+          "text": "Lihat aku melompat tinggi! Hap! Aku menemukan tetesan embun yang kedua di dahan pohon tinggi ini!"
+        },
+        {
+          "speaker": "leo",
+          "text": "Wah tangkapan yang bagus Ciki! Teman-teman di rumah, ayo ucapkan angka dua dengan nyaring! Dua!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Low angle shot, brown squirrel jumping off tree branch holding a sparkling dewdrop, cute lion cub reaching up below, 3d. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 6,
+      "camera": "shake_laugh",
+      "bg_mood": "lucu_ceria",
+      "sfx": "sneeze",
+      "emotion": "lucu",
+      "visual": "Pipit bersin saat hinggap di dekat embun ketiga di bunga.",
+      "leo_action": "Tertawa terbahak-bahak melihat Pipit yang tak sengaja bersin.",
+      "dialogues": [
+        {
+          "speaker": "teman_1",
+          "text": "Huuu... hachiim! Aduh maafkan aku, hidungku gatal! Tapi lihat, ini tetesan embun ketiga yang kita cari!"
+        },
+        {
+          "speaker": "leo",
+          "text": "Lucu sekali kamu Pipit! Yey, sekarang coba tebak ada berapa total embun yang sudah kita kumpulkan?"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Medium shot, blue bird sneezing funny facial expression, cute lion cub laughing heartily nearby, morning flowers background, 3d animation. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 7,
+      "camera": "close_up",
+      "bg_mood": "pagi_cerah",
+      "sfx": "chime",
+      "emotion": "fokus",
+      "visual": "Leo menaruh tiga embun ajaib di atas kuncup bunga.",
+      "leo_action": "Tersenyum lembut meneteskan embun berkilau ke atas kuncup.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Ayo hitung bersama lagi! Satu... dua... tiga! Tiga tetes embun subuh ajaib sudah siap menetes!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Pintar sekali teman-teman! Kerjasama yang sungguh luar biasa antara Leo, Pipit, Ciki, dan kalian semua!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Extreme close up, cute lion cub carefully placing glowing dewdrops onto a purple flower bud, magical sparkles, 3d style. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 8,
+      "camera": "zoom_out",
+      "bg_mood": "ajaib_emas",
+      "sfx": "whoosh",
+      "emotion": "takjub",
+      "visual": "Bunga raksasa mekar mekar sempurna memancarkan cahaya warna-warni indah.",
+      "leo_action": "Bertepuk tangan gembira melihat bunga mekar dengan sangat indah.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Wah ajaib sekali! Bunganya mekar sempurna dan mengeluarkan wangi yang sangat harum di pagi subuh ini!"
+        },
+        {
+          "speaker": "teman_1",
+          "text": "Indah sekali! Terima kasih banyak Leo dan teman-teman di rumah yang sudah membantu berhitung!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Wide shot, magnificent purple flower blooming brilliantly under morning sunlight, lion cub and animal friends cheering in awe, 3d. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 9,
+      "camera": "pan_right",
+      "bg_mood": "taman_siang",
+      "sfx": "laugh",
+      "emotion": "gembira",
+      "visual": "Leo dan kawan-kawan menari gembira di sekitar bunga mekar.",
+      "leo_action": "Menari melompat-lompat kecil memegang tangan kawan-kawannya dengan ceria.",
+      "dialogues": [
+        {
+          "speaker": "teman_2",
+          "text": "Hore! Taman kita sekarang jadi bertambah indah dan penuh warna berkat bantuan embun subuh!"
+        },
+        {
+          "speaker": "leo",
+          "text": "Menolong sesama dan menjaga keindahan alam di pagi hari itu rasanya menyenangkan sekali ya teman-teman!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Medium shot, cute lion cub dancing happily around giant blooming flower with squirrel and bird, bright cheerful park background, 3d. Aspect ratio 16:9, no text, no watermark."
+    },
+    {
+      "shot_no": 10,
+      "camera": "zoom_in",
+      "bg_mood": "pagi_cerah",
+      "sfx": "sparkle",
+      "emotion": "hangat",
+      "visual": "Leo melambai hangat ke arah kamera di taman pagi.",
+      "leo_action": "Melambaikan tangan kanan dengan senyum manis ke kamera.",
+      "dialogues": [
+        {
+          "speaker": "leo",
+          "text": "Bangun subuh itu sehat dan menyenangkan! Sampai jumpa di petualangan seru Leo berikutnya ya, dadah!"
+        },
+        {
+          "speaker": "narator",
+          "text": "Jangan lupa selalu ceria dan rajin membantu seperti Leo ya! Sampai bertemu lagi teman-teman baik!"
+        }
+      ],
+      "image_prompt": "3D Pixar-style kids cartoon, cute 5-year-old anthropomorphic golden lion cub Leo, round expressive face, big brown eyes, short soft golden-brown mane, light blue t-shirt with yellow star emblem, red shorts, white sneakers. Close up shot, cute lion cub waving happily towards camera with warm friendly smile, sunny morning park background, 3d style. Aspect ratio 16:9, no text, no watermark."
+    }
+  ],
+  "model_used": "gemini-3.6-flash",
+  "generated_at_wib": "2026-12-27T04:31:22.840404+07:00",
+  "cost_rp": 0
+}
